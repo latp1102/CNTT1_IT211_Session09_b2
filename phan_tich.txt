@@ -1,0 +1,10 @@
+cấp độ log
+INFO:
+dùng cho các hành động chạy thành công
+WARN:
+dùng cho lỗi nghiệp vụ hoặc dữ liệu người dùng ko hợp lệ
+hệ thống vẫn hoạt động bình, ko bị xung đột
+ERROR:
+dùng cho lỗi hệ thống nghiêm trọng
+thuong liên quan dến data hoặc exception
+dev kiểm tra và xử lý gấp
